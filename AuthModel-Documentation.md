@@ -39,6 +39,7 @@ Usage:
 ```php
 // Call the login method to authenticate the user
 $authModel->login($username, $password);
+```
 
 register($username, $email, $password, $confirm_password)
 This method is used to register a new user by adding their information to the database.
