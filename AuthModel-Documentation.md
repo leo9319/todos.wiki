@@ -15,10 +15,6 @@ To get started with the `AuthModel` class, follow these steps:
 
 1. Include the necessary files for the database connection and the `AuthModel` class in your PHP file:
 
-```php
-// Replace 'path_to_your_model_file' with the actual path to your AuthModel.php file
-require_once 'path_to_your_model_file/AuthModel.php';```php
-
 Create an instance of the AuthModel class:
 $authModel = new AuthModel();
 
