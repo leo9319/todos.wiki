@@ -17,7 +17,7 @@ To get started with the `AuthModel` class, follow these steps:
 
 ```php
 // Replace 'path_to_your_model_file' with the actual path to your AuthModel.php file
-require_once 'path_to_your_model_file/AuthModel.php';
+require_once 'path_to_your_model_file/AuthModel.php';```
 
 
 Create an instance of the AuthModel class:
