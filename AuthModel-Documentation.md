@@ -36,6 +36,7 @@ $password (string): The password provided by the user during login.
 Return Type: void
 
 Usage:
+```php
 // Call the login method to authenticate the user
 $authModel->login($username, $password);
 
